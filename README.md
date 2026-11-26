@@ -1,5 +1,3 @@
-Absolutely. Since this is specifically a **README artifact** for your project, I'll make it interview-oriented: clear architecture, class responsibilities, request flow, RAG flow, MCP flow, configuration, and likely interview talking points—without making the project sound more complicated than it is.
-
 # AI-Powered Application Log Analyzer
 
 An AI-powered backend that analyzes application logs using **Google Gemini**, enriches analysis with **Retrieval-Augmented Generation (RAG)** using **PostgreSQL + pgvector**, and exposes selected capabilities through an **MCP (Model Context Protocol) server**.
